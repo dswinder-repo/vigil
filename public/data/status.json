@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-25T13:13:30.180Z",
- "sourcesOk": 260,
- "sourcesTotal": 283,
+ "fetchedAt": "2026-12-25T13:41:22.490Z",
+ "sourcesOk": 247,
+ "sourcesTotal": 271,
  "items": [
   {
    "source": "Air Force Magazine",
@@ -16,25 +16,31 @@
    "error": "GDELT not used for this panel"
   },
   {
-   "source": "gdelt:security",
-   "group": "gdelt.json",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
    "source": "gdelt:politics",
    "group": "gdelt.json",
    "ok": false,
    "error": "HTTP 429"
   },
   {
-   "source": "coverage: South Sudan political crisis and hunger",
-   "group": "coverage",
+   "source": "search: Iran strike",
+   "group": "signals.json",
    "ok": false,
-   "error": "thin: 4 events in 48h"
+   "error": "HTTP 429"
   },
   {
-   "source": "coverage: Rwanda",
+   "source": "search: Congo Ebola outbreak",
+   "group": "signals.json",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "source": "search: Yemen hunger",
+   "group": "signals.json",
+   "ok": false,
+   "error": "HTTP 429"
+  },
+  {
+   "source": "coverage: South Sudan political crisis and hunger",
    "group": "coverage",
    "ok": false,
    "error": "thin: 4 events in 48h"
@@ -46,10 +52,10 @@
    "error": "thin: 4 events in 48h"
   },
   {
-   "source": "coverage: Belarus",
+   "source": "coverage: Rwanda",
    "group": "coverage",
    "ok": false,
-   "error": "thin: 4 events in 48h"
+   "error": "thin: 3 events in 48h"
   },
   {
    "source": "coverage: Algeria",
@@ -82,12 +88,6 @@
    "error": "quiet: 0 events in 48h"
   },
   {
-   "source": "coverage: Spain housing protests and snap election",
-   "group": "coverage",
-   "ok": false,
-   "error": "thin: 2 events in 48h"
-  },
-  {
    "source": "coverage: Niger mutiny and junta rifts",
    "group": "coverage",
    "ok": false,
@@ -107,6 +107,12 @@
   },
   {
    "source": "coverage: Ecuador gang war",
+   "group": "coverage",
+   "ok": false,
+   "error": "thin: 1 events in 48h"
+  },
+  {
+   "source": "coverage: Spain housing protests and snap election",
    "group": "coverage",
    "ok": false,
    "error": "thin: 1 events in 48h"
@@ -142,6 +148,12 @@
    "error": "last reviewed 2026-10-07; due for review"
   },
   {
+   "source": "Al Jazeera",
+   "group": "news.json",
+   "ok": true,
+   "count": 23
+  },
+  {
    "source": "BBC World",
    "group": "news.json",
    "ok": true,
@@ -154,22 +166,16 @@
    "count": 21
   },
   {
-   "source": "Al Jazeera",
+   "source": "Middle East Eye",
    "group": "news.json",
    "ok": true,
-   "count": 23
+   "count": 20
   },
   {
    "source": "Foreign Policy",
    "group": "news.json",
    "ok": true,
    "count": 23
-  },
-  {
-   "source": "Middle East Eye",
-   "group": "news.json",
-   "ok": true,
-   "count": 20
   },
   {
    "source": "The Diplomat",
@@ -190,34 +196,16 @@
    "count": 19
   },
   {
-   "source": "War on the Rocks",
-   "group": "news.json",
-   "ok": true,
-   "count": 93
-  },
-  {
    "source": "Long War Journal",
    "group": "news.json",
    "ok": true,
    "count": 30
   },
   {
-   "source": "Reuters",
+   "source": "War on the Rocks",
    "group": "news.json",
    "ok": true,
-   "count": 88
-  },
-  {
-   "source": "AP News",
-   "group": "news.json",
-   "ok": true,
-   "count": 87
-  },
-  {
-   "source": "World Headlines",
-   "group": "news.json",
-   "ok": true,
-   "count": 68
+   "count": 93
   },
   {
    "source": "ProPublica",
@@ -226,10 +214,10 @@
    "count": 20
   },
   {
-   "source": "Lawfare",
+   "source": "World Headlines",
    "group": "news.json",
    "ok": true,
-   "count": 35
+   "count": 69
   },
   {
    "source": "ISW",
@@ -238,16 +226,34 @@
    "count": 48
   },
   {
-   "source": "Chatham House",
+   "source": "AP News",
    "group": "news.json",
    "ok": true,
-   "count": 19
+   "count": 86
+  },
+  {
+   "source": "Reuters",
+   "group": "news.json",
+   "ok": true,
+   "count": 89
+  },
+  {
+   "source": "Lawfare",
+   "group": "news.json",
+   "ok": true,
+   "count": 35
   },
   {
    "source": "Carnegie",
    "group": "news.json",
    "ok": true,
-   "count": 25
+   "count": 24
+  },
+  {
+   "source": "Chatham House",
+   "group": "news.json",
+   "ok": true,
+   "count": 20
   },
   {
    "source": "Crisis Group ICG",
@@ -268,22 +274,16 @@
    "count": 9
   },
   {
-   "source": "Defense One",
-   "group": "osint.json",
-   "ok": true,
-   "count": 22
-  },
-  {
    "source": "Breaking Defense",
    "group": "osint.json",
    "ok": true,
    "count": 14
   },
   {
-   "source": "Task & Purpose",
+   "source": "Defense One",
    "group": "osint.json",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "source": "Arms Control Wonk",
@@ -292,16 +292,10 @@
    "count": 4
   },
   {
-   "source": "Human Rights Watch",
+   "source": "Task & Purpose",
    "group": "osint.json",
    "ok": true,
-   "count": 19
-  },
-  {
-   "source": "SOFREP",
-   "group": "osint.json",
-   "ok": true,
-   "count": 39
+   "count": 22
   },
   {
    "source": "The War Zone",
@@ -310,10 +304,10 @@
    "count": 31
   },
   {
-   "source": "Military Times",
+   "source": "SOFREP",
    "group": "osint.json",
    "ok": true,
-   "count": 9
+   "count": 40
   },
   {
    "source": "Amnesty International",
@@ -322,10 +316,22 @@
    "count": 12
   },
   {
+   "source": "Human Rights Watch",
+   "group": "osint.json",
+   "ok": true,
+   "count": 19
+  },
+  {
    "source": "Krebs on Security",
    "group": "osint.json",
    "ok": true,
    "count": 8
+  },
+  {
+   "source": "Military Times",
+   "group": "osint.json",
+   "ok": true,
+   "count": 9
   },
   {
    "source": "Space News",
@@ -352,10 +358,10 @@
    "count": 9
   },
   {
-   "source": "Dark Reading",
+   "source": "Navy Times",
    "group": "osint.json",
    "ok": true,
-   "count": 48
+   "count": 8
   },
   {
    "source": "RAND",
@@ -364,16 +370,10 @@
    "count": 20
   },
   {
-   "source": "Navy Times",
+   "source": "Dark Reading",
    "group": "osint.json",
    "ok": true,
-   "count": 8
-  },
-  {
-   "source": "CSIS Analysis",
-   "group": "osint.json",
-   "ok": true,
-   "count": 10
+   "count": 48
   },
   {
    "source": "Threatpost",
@@ -382,19 +382,7 @@
    "count": 9
   },
   {
-   "source": "Brookings",
-   "group": "osint.json",
-   "ok": true,
-   "count": 94
-  },
-  {
-   "source": "SIPRI",
-   "group": "osint.json",
-   "ok": true,
-   "count": 45
-  },
-  {
-   "source": "Naval News",
+   "source": "CSIS Analysis",
    "group": "osint.json",
    "ok": true,
    "count": 10
@@ -404,6 +392,12 @@
    "group": "osint.json",
    "ok": true,
    "count": 9
+  },
+  {
+   "source": "SIPRI",
+   "group": "osint.json",
+   "ok": true,
+   "count": 45
   },
   {
    "source": "ReliefWeb Updates",
@@ -418,10 +412,22 @@
    "count": 82
   },
   {
+   "source": "Naval News",
+   "group": "osint.json",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "source": "Brookings",
+   "group": "osint.json",
+   "ok": true,
+   "count": 94
+  },
+  {
    "source": "Military fallback (5 queries)",
    "group": "military.json",
    "ok": true,
-   "count": 214
+   "count": 201
   },
   {
    "source": "Yahoo Finance",
@@ -445,7 +451,13 @@
    "source": "snapshot:polymarket.json",
    "group": "snapshots",
    "ok": true,
-   "count": 755353
+   "count": 758582
+  },
+  {
+   "source": "snapshot:aircraft.json",
+   "group": "snapshots",
+   "ok": true,
+   "count": 14165
   },
   {
    "source": "snapshot:firms.csv",
@@ -454,82 +466,16 @@
    "count": 421449
   },
   {
-   "source": "snapshot:aircraft.json",
-   "group": "snapshots",
-   "ok": true,
-   "count": 12787
-  },
-  {
    "source": "snapshot:gdacs.xml",
    "group": "snapshots",
    "ok": true,
    "count": 516462
   },
   {
-   "source": "portwatch:bab-el-mandeb",
-   "group": "chokepoints.json",
+   "source": "gdelt:security",
+   "group": "gdelt.json",
    "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:suez",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:hormuz",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:turkish-straits",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:panama",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:malacca",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:lombok",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:dover",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:good-hope",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:gibraltar",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
-  },
-  {
-   "source": "portwatch:taiwan-strait",
-   "group": "chokepoints.json",
-   "ok": true,
-   "count": 416
+   "count": 75
   },
   {
    "source": "gdelt:human",
@@ -556,16 +502,16 @@
    "count": 17
   },
   {
-   "source": "The National (UAE)",
-   "group": "regional.json",
-   "ok": true,
-   "count": 97
-  },
-  {
    "source": "Amwaj.media",
    "group": "regional.json",
    "ok": true,
    "count": 53
+  },
+  {
+   "source": "The National (UAE)",
+   "group": "regional.json",
+   "ok": true,
+   "count": 97
   },
   {
    "source": "Asharq Al-Awsat (EN)",
@@ -583,7 +529,7 @@
    "source": "Tehran Times",
    "group": "regional.json",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "source": "The New Humanitarian",
@@ -598,25 +544,25 @@
    "count": 10
   },
   {
-   "source": "Ukrainska Pravda (EN)",
-   "group": "regional.json",
-   "ok": true,
-   "count": 20
-  },
-  {
    "source": "Meduza (EN)",
    "group": "regional.json",
    "ok": true,
    "count": 28
   },
   {
-   "source": "DVB English",
+   "source": "Ukrainska Pravda (EN)",
+   "group": "regional.json",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "source": "Sudans Post",
    "group": "regional.json",
    "ok": true,
    "count": 10
   },
   {
-   "source": "Sudans Post",
+   "source": "DVB English",
    "group": "regional.json",
    "ok": true,
    "count": 10
@@ -634,6 +580,12 @@
    "count": 24
   },
   {
+   "source": "Kyiv Independent",
+   "group": "regional.json",
+   "ok": true,
+   "count": 96
+  },
+  {
    "source": "Radio Tamazuj",
    "group": "regional.json",
    "ok": true,
@@ -646,22 +598,10 @@
    "count": 8
   },
   {
-   "source": "Kyiv Independent",
-   "group": "regional.json",
-   "ok": true,
-   "count": 96
-  },
-  {
    "source": "Mexico News Daily",
    "group": "regional.json",
    "ok": true,
    "count": 8
-  },
-  {
-   "source": "Myanmar Now",
-   "group": "regional.json",
-   "ok": true,
-   "count": 10
   },
   {
    "source": "MercoPress",
@@ -670,10 +610,10 @@
    "count": 10
   },
   {
-   "source": "Caracas Chronicles",
+   "source": "Myanmar Now",
    "group": "regional.json",
    "ok": true,
-   "count": 2
+   "count": 10
   },
   {
    "source": "RFI Afrique",
@@ -682,16 +622,16 @@
    "count": 26
   },
   {
+   "source": "Caracas Chronicles",
+   "group": "regional.json",
+   "ok": true,
+   "count": 2
+  },
+  {
    "source": "Africanews",
    "group": "regional.json",
    "ok": true,
    "count": 47
-  },
-  {
-   "source": "Global Voices",
-   "group": "regional.json",
-   "ok": true,
-   "count": 14
   },
   {
    "source": "Dawn",
@@ -706,10 +646,10 @@
    "count": 9
   },
   {
-   "source": "Premium Times",
+   "source": "Rappler",
    "group": "regional.json",
    "ok": true,
-   "count": 14
+   "count": 8
   },
   {
    "source": "Hindustan Times World",
@@ -724,16 +664,22 @@
    "count": 9
   },
   {
+   "source": "Premium Times",
+   "group": "regional.json",
+   "ok": true,
+   "count": 15
+  },
+  {
    "source": "Balkan Insight",
    "group": "regional.json",
    "ok": true,
    "count": 85
   },
   {
-   "source": "Rappler",
+   "source": "Global Voices",
    "group": "regional.json",
    "ok": true,
-   "count": 8
+   "count": 14
   },
   {
    "source": "Radio Dabanga",
@@ -742,28 +688,10 @@
    "count": 12
   },
   {
-   "source": "search: Russia strike Kyiv",
-   "group": "signals.json",
-   "ok": true,
-   "count": 99
-  },
-  {
    "source": "search: Ukraine front line",
    "group": "signals.json",
    "ok": true,
    "count": 84
-  },
-  {
-   "source": "search: Iran strike",
-   "group": "signals.json",
-   "ok": true,
-   "count": 98
-  },
-  {
-   "source": "search: Strait of Hormuz",
-   "group": "signals.json",
-   "ok": true,
-   "count": 100
   },
   {
    "source": "search: Ukraine war",
@@ -772,16 +700,28 @@
    "count": 97
   },
   {
+   "source": "search: Strait of Hormuz",
+   "group": "signals.json",
+   "ok": true,
+   "count": 100
+  },
+  {
+   "source": "search: Russia strike Kyiv",
+   "group": "signals.json",
+   "ok": true,
+   "count": 99
+  },
+  {
    "source": "search: Iran war",
    "group": "signals.json",
    "ok": true,
-   "count": 96
+   "count": 95
   },
   {
-   "source": "search: Kordofan fighting",
+   "source": "search: Bab el-Mandeb",
    "group": "signals.json",
    "ok": true,
-   "count": 5
+   "count": 34
   },
   {
    "source": "search: El Obeid",
@@ -790,52 +730,46 @@
    "count": 5
   },
   {
-   "source": "search: Bab el-Mandeb",
-   "group": "signals.json",
-   "ok": true,
-   "count": 35
-  },
-  {
    "source": "search: Houthi Saudi",
    "group": "signals.json",
    "ok": true,
    "count": 99
   },
   {
-   "source": "search: Yemen Houthis",
-   "group": "signals.json",
-   "ok": true,
-   "count": 98
-  },
-  {
-   "source": "search: Sudan RSF",
-   "group": "signals.json",
-   "ok": true,
-   "count": 99
-  },
-  {
-   "source": "search: Ethiopia Tigray fighting",
-   "group": "signals.json",
-   "ok": true,
-   "count": 8
-  },
-  {
-   "source": "search: Eritrean troops Tigray",
+   "source": "search: Kordofan fighting",
    "group": "signals.json",
    "ok": true,
    "count": 5
   },
   {
-   "source": "search: Ethiopia Eritrea",
+   "source": "search: Ethiopia Tigray fighting",
    "group": "signals.json",
    "ok": true,
-   "count": 54
+   "count": 9
+  },
+  {
+   "source": "search: Fano Amhara",
+   "group": "signals.json",
+   "ok": true,
+   "count": 7
+  },
+  {
+   "source": "search: Eritrean troops Tigray",
+   "group": "signals.json",
+   "ok": true,
+   "count": 6
+  },
+  {
+   "source": "search: El Obeid siege humanitarian",
+   "group": "signals.json",
+   "ok": true,
+   "count": 0
   },
   {
    "source": "search: Sudan famine",
    "group": "signals.json",
    "ok": true,
-   "count": 52
+   "count": 51
   },
   {
    "source": "search: Sudan displacement WFP",
@@ -850,22 +784,16 @@
    "count": 6
   },
   {
-   "source": "search: Congo Ebola outbreak",
-   "group": "signals.json",
-   "ok": true,
-   "count": 56
-  },
-  {
    "source": "search: eastern Congo humanitarian",
    "group": "signals.json",
    "ok": true,
-   "count": 37
+   "count": 38
   },
   {
    "source": "search: Bangladesh attack",
    "group": "signals.json",
    "ok": true,
-   "count": 56
+   "count": 55
   },
   {
    "source": "search: Bangladesh clashes",
@@ -874,16 +802,22 @@
    "count": 33
   },
   {
-   "source": "search: Saudi Arabia clashes",
+   "source": "search: Yemen Houthis",
    "group": "signals.json",
    "ok": true,
-   "count": 50
+   "count": 98
   },
   {
-   "source": "search: Saudi Arabia attack",
+   "source": "search: Sudan RSF",
    "group": "signals.json",
    "ok": true,
-   "count": 77
+   "count": 99
+  },
+  {
+   "source": "search: Ethiopia Eritrea",
+   "group": "signals.json",
+   "ok": true,
+   "count": 54
   },
   {
    "source": "search: United Arab Emirates attack",
@@ -895,13 +829,13 @@
    "source": "search: United Arab Emirates clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 39
+   "count": 34
   },
   {
    "source": "search: Hezbollah Israel",
    "group": "signals.json",
    "ok": true,
-   "count": 87
+   "count": 84
   },
   {
    "source": "search: southern Lebanon strike",
@@ -910,22 +844,10 @@
    "count": 53
   },
   {
-   "source": "search: Taliban Pakistan border clashes",
-   "group": "signals.json",
-   "ok": true,
-   "count": 28
-  },
-  {
    "source": "search: Pakistan Afghanistan airstrikes",
    "group": "signals.json",
    "ok": true,
    "count": 100
-  },
-  {
-   "source": "search: Arakan Army Sittwe",
-   "group": "signals.json",
-   "ok": true,
-   "count": 3
   },
   {
    "source": "search: Myanmar junta fighting",
@@ -934,22 +856,22 @@
    "count": 12
   },
   {
+   "source": "search: Taliban Pakistan border clashes",
+   "group": "signals.json",
+   "ok": true,
+   "count": 29
+  },
+  {
+   "source": "search: Arakan Army Sittwe",
+   "group": "signals.json",
+   "ok": true,
+   "count": 3
+  },
+  {
    "source": "search: Myanmar airstrike",
    "group": "signals.json",
    "ok": true,
-   "count": 14
-  },
-  {
-   "source": "search: M23 Congo",
-   "group": "signals.json",
-   "ok": true,
-   "count": 7
-  },
-  {
-   "source": "search: Burkina Faso jihadist attack",
-   "group": "signals.json",
-   "ok": true,
-   "count": 2
+   "count": 15
   },
   {
    "source": "search: JNIM attack Mali",
@@ -961,13 +883,19 @@
    "source": "search: eastern Congo fighting",
    "group": "signals.json",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "source": "search: South Kivu",
    "group": "signals.json",
    "ok": true,
-   "count": 14
+   "count": 16
+  },
+  {
+   "source": "search: Burkina Faso jihadist attack",
+   "group": "signals.json",
+   "ok": true,
+   "count": 2
   },
   {
    "source": "search: Sahel militants",
@@ -976,22 +904,22 @@
    "count": 6
   },
   {
-   "source": "search: Port-au-Prince violence",
-   "group": "signals.json",
-   "ok": true,
-   "count": 15
-  },
-  {
    "source": "search: Haiti gangs",
    "group": "signals.json",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
-   "source": "search: Sinaloa cartel violence",
+   "source": "search: Port-au-Prince violence",
    "group": "signals.json",
    "ok": true,
-   "count": 4
+   "count": 14
+  },
+  {
+   "source": "search: Saudi Arabia attack",
+   "group": "signals.json",
+   "ok": true,
+   "count": 77
   },
   {
    "source": "search: Culiacan",
@@ -1000,16 +928,22 @@
    "count": 5
   },
   {
-   "source": "search: France lycee protests arrests",
+   "source": "search: Mexico cartel",
    "group": "signals.json",
    "ok": true,
-   "count": 1
+   "count": 14
   },
   {
    "source": "search: France student protests",
    "group": "signals.json",
    "ok": true,
-   "count": 16
+   "count": 15
+  },
+  {
+   "source": "search: France lycee protests arrests",
+   "group": "signals.json",
+   "ok": true,
+   "count": 1
   },
   {
    "source": "search: Lecornu schools protests",
@@ -1027,49 +961,37 @@
    "source": "search: Haiti displacement",
    "group": "signals.json",
    "ok": true,
-   "count": 36
-  },
-  {
-   "source": "search: Gaza humanitarian",
-   "group": "signals.json",
-   "ok": true,
-   "count": 56
+   "count": 37
   },
   {
    "source": "search: Haiti election December",
    "group": "signals.json",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "source": "search: Gaza malnutrition",
    "group": "signals.json",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
-   "source": "search: Gaza aid OCHA",
+   "source": "search: Gaza humanitarian",
    "group": "signals.json",
    "ok": true,
-   "count": 10
-  },
-  {
-   "source": "search: Afghanistan humanitarian crisis",
-   "group": "signals.json",
-   "ok": true,
-   "count": 14
+   "count": 55
   },
   {
    "source": "search: Afghan returnees Iran Pakistan",
    "group": "signals.json",
    "ok": true,
-   "count": 10
+   "count": 13
   },
   {
-   "source": "search: Afghanistan aid cuts",
+   "source": "search: Afghanistan humanitarian crisis",
    "group": "signals.json",
    "ok": true,
-   "count": 30
+   "count": 22
   },
   {
    "source": "search: South Sudan Machar trial",
@@ -1078,40 +1000,46 @@
    "count": 2
   },
   {
-   "source": "search: South Sudan violence displacement",
+   "source": "search: Afghanistan aid cuts",
    "group": "signals.json",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "source": "search: South Sudan famine",
    "group": "signals.json",
    "ok": true,
-   "count": 48
+   "count": 50
   },
   {
    "source": "search: Yemen displacement",
    "group": "signals.json",
    "ok": true,
-   "count": 49
+   "count": 50
   },
   {
-   "source": "search: Yemen hunger",
+   "source": "search: Saudi Arabia clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 20
+   "count": 50
   },
   {
-   "source": "search: Yemen humanitarian crisis",
+   "source": "search: M23 Congo",
    "group": "signals.json",
    "ok": true,
-   "count": 51
+   "count": 8
   },
   {
    "source": "search: Egypt attack",
    "group": "signals.json",
    "ok": true,
    "count": 56
+  },
+  {
+   "source": "search: Sinaloa cartel violence",
+   "group": "signals.json",
+   "ok": true,
+   "count": 4
   },
   {
    "source": "search: Egypt clashes",
@@ -1132,22 +1060,16 @@
    "count": 4
   },
   {
-   "source": "search: Rwanda clashes",
+   "source": "search: Rwanda attack",
    "group": "signals.json",
    "ok": true,
    "count": 5
   },
   {
-   "source": "search: Rwanda attack",
+   "source": "search: Rwanda clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 3
-  },
-  {
-   "source": "search: Algeria attack",
-   "group": "signals.json",
-   "ok": true,
-   "count": 7
+   "count": 5
   },
   {
    "source": "search: Algeria clashes",
@@ -1156,22 +1078,22 @@
    "count": 2
   },
   {
-   "source": "search: Benin attack",
+   "source": "search: Algeria attack",
    "group": "signals.json",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
-   "source": "search: Benin clashes",
+   "source": "search: Gaza aid OCHA",
    "group": "signals.json",
    "ok": true,
-   "count": 0
+   "count": 10
   },
   {
    "source": "search: Belize attack",
    "group": "signals.json",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "source": "search: Belize clashes",
@@ -1180,10 +1102,22 @@
    "count": 1
   },
   {
+   "source": "search: South Sudan violence displacement",
+   "group": "signals.json",
+   "ok": true,
+   "count": 32
+  },
+  {
    "source": "search: El Salvador attack",
    "group": "signals.json",
    "ok": true,
-   "count": 9
+   "count": 8
+  },
+  {
+   "source": "search: El Salvador clashes",
+   "group": "signals.json",
+   "ok": true,
+   "count": 6
   },
   {
    "source": "search: Honduras clashes",
@@ -1198,10 +1132,10 @@
    "count": 0
   },
   {
-   "source": "search: El Salvador clashes",
+   "source": "search: Yemen humanitarian crisis",
    "group": "signals.json",
    "ok": true,
-   "count": 6
+   "count": 52
   },
   {
    "source": "search: Russia clashes",
@@ -1213,25 +1147,13 @@
    "source": "search: Belarus attack",
    "group": "signals.json",
    "ok": true,
-   "count": 51
-  },
-  {
-   "source": "search: Fano Amhara",
-   "group": "signals.json",
-   "ok": true,
-   "count": 8
+   "count": 52
   },
   {
    "source": "search: Russia attack",
    "group": "signals.json",
    "ok": true,
    "count": 99
-  },
-  {
-   "source": "search: El Obeid siege humanitarian",
-   "group": "signals.json",
-   "ok": true,
-   "count": 0
   },
   {
    "source": "search: Belarus clashes",
@@ -1243,19 +1165,13 @@
    "source": "search: Eritrea attack",
    "group": "signals.json",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "source": "search: Eritrea clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 11
-  },
-  {
-   "source": "search: Australia protest",
-   "group": "signals.json",
-   "ok": true,
-   "count": 50
+   "count": 17
   },
   {
    "source": "search: Australia attack",
@@ -1270,18 +1186,6 @@
    "count": 35
   },
   {
-   "source": "search: Australia crisis",
-   "group": "signals.json",
-   "ok": true,
-   "count": 47
-  },
-  {
-   "source": "search: Canada attack",
-   "group": "signals.json",
-   "ok": true,
-   "count": 44
-  },
-  {
    "source": "search: Canada crisis",
    "group": "signals.json",
    "ok": true,
@@ -1291,7 +1195,13 @@
    "source": "search: Jordan protest",
    "group": "signals.json",
    "ok": true,
-   "count": 5
+   "count": 8
+  },
+  {
+   "source": "search: Jordan attack",
+   "group": "signals.json",
+   "ok": true,
+   "count": 33
   },
   {
    "source": "search: Jordan crisis",
@@ -1300,40 +1210,40 @@
    "count": 22
   },
   {
-   "source": "search: Jordan attack",
-   "group": "signals.json",
-   "ok": true,
-   "count": 32
-  },
-  {
    "source": "search: US boat strike drug",
    "group": "signals.json",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
-   "source": "search: US drones Colombia Ecuador cartels",
+   "source": "search: Benin clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
-   "source": "search: al-Shabaab attack",
+   "source": "search: Benin attack",
    "group": "signals.json",
    "ok": true,
-   "count": 10
-  },
-  {
-   "source": "search: Gaza strike",
-   "group": "signals.json",
-   "ok": true,
-   "count": 96
+   "count": 7
   },
   {
    "source": "search: Gaza ceasefire",
    "group": "signals.json",
    "ok": true,
    "count": 48
+  },
+  {
+   "source": "search: Gaza strike",
+   "group": "signals.json",
+   "ok": true,
+   "count": 97
+  },
+  {
+   "source": "search: al-Shabaab attack",
+   "group": "signals.json",
+   "ok": true,
+   "count": 7
   },
   {
    "source": "search: Somalia airstrike",
@@ -1351,7 +1261,7 @@
    "source": "search: ISWAP Borno",
    "group": "signals.json",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "source": "search: Zamfara bandits",
@@ -1366,16 +1276,10 @@
    "count": 49
   },
   {
-   "source": "search: SPLA-IO Jonglei",
-   "group": "signals.json",
-   "ok": true,
-   "count": 0
-  },
-  {
    "source": "search: Khyber Pakhtunkhwa militants",
    "group": "signals.json",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "source": "search: South Sudan fighting",
@@ -1384,10 +1288,16 @@
    "count": 48
   },
   {
+   "source": "search: SPLA-IO Jonglei",
+   "group": "signals.json",
+   "ok": true,
+   "count": 0
+  },
+  {
    "source": "search: Colombia ELN",
    "group": "signals.json",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "source": "search: FARC dissidents attack",
@@ -1408,10 +1318,22 @@
    "count": 0
   },
   {
+   "source": "search: Australia protest",
+   "group": "signals.json",
+   "ok": true,
+   "count": 50
+  },
+  {
    "source": "search: Cameroon Anglophone separatists",
    "group": "signals.json",
    "ok": true,
    "count": 0
+  },
+  {
+   "source": "search: Australia crisis",
+   "group": "signals.json",
+   "ok": true,
+   "count": 47
   },
   {
    "source": "search: Ecuador gang violence",
@@ -1432,10 +1354,10 @@
    "count": 10
   },
   {
-   "source": "search: Mexico cartel",
+   "source": "search: India election commission protests",
    "group": "signals.json",
    "ok": true,
-   "count": 15
+   "count": 20
   },
   {
    "source": "search: Gyanesh Kumar resignation protest",
@@ -1444,40 +1366,40 @@
    "count": 5
   },
   {
-   "source": "search: India election commission protests",
-   "group": "signals.json",
-   "ok": true,
-   "count": 24
-  },
-  {
    "source": "search: Spain housing protests",
    "group": "signals.json",
    "ok": true,
-   "count": 11
-  },
-  {
-   "source": "search: Sanchez snap election",
-   "group": "signals.json",
-   "ok": true,
-   "count": 6
-  },
-  {
-   "source": "search: Spain general strike housing",
-   "group": "signals.json",
-   "ok": true,
-   "count": 1
+   "count": 10
   },
   {
    "source": "search: India voter roll revision protest",
    "group": "signals.json",
    "ok": true,
-   "count": 14
+   "count": 13
+  },
+  {
+   "source": "search: Spain general strike housing",
+   "group": "signals.json",
+   "ok": true,
+   "count": 2
+  },
+  {
+   "source": "search: Sanchez snap election",
+   "group": "signals.json",
+   "ok": true,
+   "count": 7
   },
   {
    "source": "search: Serbia election Vucic",
    "group": "signals.json",
    "ok": true,
    "count": 18
+  },
+  {
+   "source": "search: Canada attack",
+   "group": "signals.json",
+   "ok": true,
+   "count": 44
   },
   {
    "source": "search: Serbia student protests",
@@ -1498,16 +1420,16 @@
    "count": 0
   },
   {
+   "source": "search: Serbia October 25 election",
+   "group": "signals.json",
+   "ok": true,
+   "count": 6
+  },
+  {
    "source": "search: Niamey soldiers arrested",
    "group": "signals.json",
    "ok": true,
    "count": 0
-  },
-  {
-   "source": "search: Serbia October 25 election",
-   "group": "signals.json",
-   "ok": true,
-   "count": 7
   },
   {
    "source": "search: PTI long march Islamabad",
@@ -1519,19 +1441,25 @@
    "source": "search: Imran Khan release protest",
    "group": "signals.json",
    "ok": true,
-   "count": 28
+   "count": 24
   },
   {
-   "source": "search: Pakistan PTI arrests",
+   "source": "search: Albania protests Rama",
    "group": "signals.json",
    "ok": true,
-   "count": 35
+   "count": 33
   },
   {
    "source": "search: Flamingo Revolution Albania",
    "group": "signals.json",
    "ok": true,
-   "count": 6
+   "count": 7
+  },
+  {
+   "source": "search: Pakistan PTI arrests",
+   "group": "signals.json",
+   "ok": true,
+   "count": 33
   },
   {
    "source": "search: Albania Kushner resort protest",
@@ -1540,16 +1468,16 @@
    "count": 3
   },
   {
-   "source": "search: Albania protests Rama",
-   "group": "signals.json",
-   "ok": true,
-   "count": 34
-  },
-  {
    "source": "search: Venezuela protests",
    "group": "signals.json",
    "ok": true,
    "count": 24
+  },
+  {
+   "source": "search: Belgium austerity strike protest",
+   "group": "signals.json",
+   "ok": true,
+   "count": 0
   },
   {
    "source": "search: Venezuela blackout protests",
@@ -1561,13 +1489,7 @@
    "source": "search: Machado return elections Venezuela",
    "group": "signals.json",
    "ok": true,
-   "count": 5
-  },
-  {
-   "source": "search: Belgium austerity strike protest",
-   "group": "signals.json",
-   "ok": true,
-   "count": 0
+   "count": 6
   },
   {
    "source": "search: Brussels protest police clashes",
@@ -1576,28 +1498,34 @@
    "count": 3
   },
   {
-   "source": "search: Belgium unions government cuts",
-   "group": "signals.json",
-   "ok": true,
-   "count": 2
-  },
-  {
    "source": "search: Tajikistan clashes",
    "group": "signals.json",
    "ok": true,
    "count": 0
   },
   {
+   "source": "search: Belgium unions government cuts",
+   "group": "signals.json",
+   "ok": true,
+   "count": 1
+  },
+  {
    "source": "search: Iraq clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 25
+   "count": 28
   },
   {
    "source": "search: Tajikistan attack",
    "group": "signals.json",
    "ok": true,
-   "count": 4
+   "count": 5
+  },
+  {
+   "source": "search: Iraq attack",
+   "group": "signals.json",
+   "ok": true,
+   "count": 99
   },
   {
    "source": "search: Western Sahara attack",
@@ -1612,10 +1540,10 @@
    "count": 2
   },
   {
-   "source": "search: Iraq attack",
+   "source": "search: Paraguay attack",
    "group": "signals.json",
    "ok": true,
-   "count": 99
+   "count": 14
   },
   {
    "source": "search: Paraguay clashes",
@@ -1624,40 +1552,40 @@
    "count": 5
   },
   {
-   "source": "search: Paraguay attack",
+   "source": "search: Bahrain attack",
    "group": "signals.json",
    "ok": true,
-   "count": 12
+   "count": 44
   },
   {
    "source": "search: Bahrain clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 5
-  },
-  {
-   "source": "search: Bahrain attack",
-   "group": "signals.json",
-   "ok": true,
-   "count": 43
-  },
-  {
-   "source": "search: Kuwait attack",
-   "group": "signals.json",
-   "ok": true,
-   "count": 60
+   "count": 4
   },
   {
    "source": "search: Kuwait clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 13
+   "count": 12
+  },
+  {
+   "source": "search: Kuwait attack",
+   "group": "signals.json",
+   "ok": true,
+   "count": 58
   },
   {
    "source": "search: Oman clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 12
+   "count": 11
+  },
+  {
+   "source": "search: Oman attack",
+   "group": "signals.json",
+   "ok": true,
+   "count": 99
   },
   {
    "source": "search: Qatar attack",
@@ -1669,13 +1597,7 @@
    "source": "search: Qatar clashes",
    "group": "signals.json",
    "ok": true,
-   "count": 15
-  },
-  {
-   "source": "search: Guinea clashes",
-   "group": "signals.json",
-   "ok": true,
-   "count": 0
+   "count": 17
   },
   {
    "source": "search: Guinea attack",
@@ -1684,10 +1606,16 @@
    "count": 7
   },
   {
-   "source": "search: Oman attack",
+   "source": "search: US drones Colombia Ecuador cartels",
    "group": "signals.json",
    "ok": true,
-   "count": 99
+   "count": 2
+  },
+  {
+   "source": "search: Guinea clashes",
+   "group": "signals.json",
+   "ok": true,
+   "count": 0
   },
   {
    "source": "search: Guinea-Bissau clashes",
