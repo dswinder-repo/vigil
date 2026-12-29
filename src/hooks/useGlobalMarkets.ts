@@ -2,7 +2,7 @@ import { useQuery } from '@tanstack/react-query';
 import type { MarketQuote } from '@/lib/types';
 
 /** Same server-collected file the ticker reads. */
-const FEED_URL = `${import.meta.env.BASE_URL}data/markets.json`;
+const FEED_URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/markets.json`;
 
 const SYMBOL_NAMES: Record<string, string> = {
   SPY: 'S&P 500', QQQ: 'NASDAQ', DIA: 'DOW', IWM: 'Russell',

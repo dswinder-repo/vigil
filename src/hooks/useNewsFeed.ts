@@ -9,7 +9,7 @@ import type { NewsItem } from '@/lib/types';
  * Those throttled us and failed silently. A scheduled job now collects
  * everything server-side every 15 minutes and writes /vigil/data/news.json.
  */
-const FEED_URL = `${import.meta.env.BASE_URL}data/news.json`;
+const FEED_URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/news.json`;
 
 interface FeedFile {
   fetchedAt: string;

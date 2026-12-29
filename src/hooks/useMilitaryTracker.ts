@@ -9,7 +9,7 @@ import type { MilitaryEvent } from '@/lib/types';
  * panel gets real items — it must never render "no military events" because a
  * network call failed.
  */
-const FEED_URL = `${import.meta.env.BASE_URL}data/military.json`;
+const FEED_URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/military.json`;
 
 interface FeedFile {
   fetchedAt: string | null;

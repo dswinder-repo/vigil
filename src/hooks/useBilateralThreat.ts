@@ -21,7 +21,7 @@ export interface ThreatPair {
   stale?: boolean;  // carried from the previous run
 }
 
-const FEED_URL = `${import.meta.env.BASE_URL}data/bilateral.json`;
+const FEED_URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/bilateral.json`;
 
 interface FeedFile {
   fetchedAt: string;

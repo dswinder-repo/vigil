@@ -22,7 +22,7 @@ export interface ChokepointTraffic {
   stale?: boolean;
 }
 
-const URL = `${import.meta.env.BASE_URL}data/chokepoints.json`;
+const URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/chokepoints.json`;
 
 export function useChokepointTraffic() {
   return useQuery<Map<string, ChokepointTraffic>>({

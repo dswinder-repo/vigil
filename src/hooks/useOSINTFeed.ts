@@ -2,7 +2,7 @@ import { useQuery } from '@tanstack/react-query';
 import type { OSINTPost } from '@/lib/types';
 
 /** Collected server-side every 15 minutes into /vigil/data/osint.json. */
-const FEED_URL = `${import.meta.env.BASE_URL}data/osint.json`;
+const FEED_URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/osint.json`;
 
 interface FeedFile {
   fetchedAt: string;

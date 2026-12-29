@@ -5,12 +5,22 @@
   "buildCommand": "pnpm build",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/", "destination": "/vigil/", "permanent": false }
+    {
+      "source": "/",
+      "destination": "/vigil/",
+      "permanent": false
+    }
   ],
   "headers": [
     {
       "source": "/vigil/data/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
     }
-  ]
+  ],
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':!public/data'"
 }

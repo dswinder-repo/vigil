@@ -51,7 +51,7 @@ export const INITIAL_VIEW = { longitude: 10, latitude: 25, zoom: 1.4 };
 // A scheduled job now copies each source every fifteen minutes into
 // vigil/data/raw/ and the dashboard reads its own domain instead. See
 // scripts/fetch-feeds.mjs and .github/workflows/feeds.yml.
-const SNAP = `${import.meta.env.BASE_URL}data/raw/`;
+const SNAP = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/raw/`;
 
 export const API_USGS = 'https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson';
 export const API_EONET = 'https://eonet.gsfc.nasa.gov/api/v3/events?status=open&limit=50';
@@ -61,8 +61,8 @@ export const API_EONET = 'https://eonet.gsfc.nasa.gov/api/v3/events?status=open&
 // articles, so broad terms produce false positives.
 // One file, written by the scheduled job, with each item already sorted into
 // a category. GDELT's geo endpoint was retired; see scripts/fetch-feeds.mjs.
-export const GDELT_FEED_URL = `${import.meta.env.BASE_URL}data/world.json`;
-export const HOTSPOTS_URL = `${import.meta.env.BASE_URL}data/hotspots.json`;
+export const GDELT_FEED_URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/world.json`;
+export const HOTSPOTS_URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/hotspots.json`;
 // Keep legacy single URL for backward compat reference
 export const API_GDELT = GDELT_FEED_URL;
 export const API_RELIEFWEB = SNAP + 'reliefweb-disasters.json';
@@ -73,7 +73,7 @@ export const API_GDACS = SNAP + 'gdacs.xml';
 export const API_CISA_KEV = SNAP + 'cisa-kev.json';
 // NASA's public 24-hour fire file needs no key. The feed job downloads it and
 // keeps the 400 strongest detections in data/raw/firms.csv.
-export const API_NASA_FIRMS = `${import.meta.env.BASE_URL}data/raw/firms.csv`;
+export const API_NASA_FIRMS = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/raw/firms.csv`;
 export const API_WHO_DON = SNAP + 'who-don.xml';
 export const API_NOAA_SPACE_WEATHER = 'https://services.swpc.noaa.gov/products/alerts.json';
 

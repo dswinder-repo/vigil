@@ -22,7 +22,7 @@ export interface Aircraft {
  * Positions are as of the last collection. Anything older than 90 minutes is
  * not shown.
  */
-const FEED_URL = `${import.meta.env.BASE_URL}data/raw/aircraft.json`;
+const FEED_URL = `https://raw.githubusercontent.com/dswinder-repo/vigil/main/public/data/raw/aircraft.json`;
 
 interface AdsbAircraft {
   hex?: string;
